@@ -1,0 +1,6 @@
+{
+  "name": "200 Razones",
+  "description": "Una experiencia web romántica y minimalista que muestra 100 razones para amar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
